@@ -1,4 +1,6 @@
-
+> **Este repositorio está obsoleto.** Sus ejemplos usan CFDI 3.3, que el SAT reemplazó por CFDI 4.0, y el certificado de prueba de `CSD/` venció en mayo de 2021. Para timbrar, consulta [syncfy-stamping-4.0](https://github.com/Paybook/syncfy-stamping-4.0).
+>
+> El certificado y la llave de `CSD/` son de prueba y los publica el SAT; no son de una empresa real.
 
 ## 0. Facturación (Actualización CFDI 3.3)
 

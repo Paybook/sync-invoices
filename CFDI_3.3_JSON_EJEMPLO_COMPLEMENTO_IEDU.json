@@ -14,7 +14,7 @@
       "LugarExpedicion": "05000",
       "Emisor": {
         "Rfc":   "GOYA780416GM0",
-        "Nombre": "MIGUEL ANGEL BAUTISTA MATEO",
+        "Nombre": "XOCHILT CASAS CHAVEZ",
         "RegimenFiscal": "621"
       },
 
@@ -53,7 +53,7 @@
                             "instEducativas" : {
                                 "version" : "1.0",
                                 "nombreAlumno" : "Maribel Montiel",
-                                "CURP" : "MORC001031HJCDRR07",
+                                "CURP" : "XEXX010101HNEXXXA4",
                                 "nivelEducativo" : "Bachillerato o su equivalente",
                                 "autRVOE" : "5152",
                                 "rfcPago" : "AOOR891212AAA"
